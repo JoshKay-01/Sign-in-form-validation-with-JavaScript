@@ -1,0 +1,140 @@
+
+body{
+    margin: 0px;
+    padding: 0px;
+    background-color: antiquewhite;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+.menu {
+    background-color:rgb(156, 107, 37)  ;
+    margin-top: 0px;
+    width:100vw;
+    height: 60px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 80px;
+    height: auto;
+    padding-left: 0px ;
+    margin-left: 50px;
+}
+
+form{
+
+    width: 350px;
+    min-height: 400px;
+    text-align: block;
+    background-color: rgb(241, 195, 135);
+    padding-bottom: 5 px;
+    padding-top: 10px;
+    box-shadow: 6px 4px 10px rgb(180, 142, 91);
+    margin-top: 0px;
+}
+
+.formHeader{
+    background-color: rgb(71, 49, 19) ;
+    padding: 15px;
+    width:325px;
+    border-radius: 5px  40px 0 0;
+    box-shadow: 6px 4px 10px rgb(180, 142, 91);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    font-size: large;
+    color: rgb(240, 185, 84);
+    margin-top: -40px;
+    margin-bottom: 10px;
+    height: 15px;
+}
+
+#uname,#email,#password,#passwordField {
+    width: 300px;
+    height:30px;
+    border-radius: 5px;
+    box-shadow: 6px 4px 13px rgb(121, 116, 116);
+    background-color: orange;
+    color:rgb(138, 92, 75);
+    font-weight: bold;
+    padding:5px;
+    font-family: sans-serif;
+    border: none;
+    margin:5px 0px 0px 17px ;
+
+}
+
+form input[type='text'] {
+
+    font-family: sans-serif;
+    color:rgb(110, 51, 30);
+    font-size: 15px;
+
+}
+form input[type='email'] {
+    font-family: sans-serif;
+    color:rgb(110, 51, 30);
+    font-size: 15px;
+
+}
+
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover ,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+    transition: background-color 5000s ease-in-out;
+    -webkit-text-fill-color: rgb(110, 51, 30) !important;
+    
+}
+
+
+label{
+    margin-left: 20px;
+    font-weight: bold;
+    padding-bottom:0px;
+    font-family: sans-serif;
+    color:rgb(110, 51, 30);
+    
+}
+.showPass {
+    margin: 10px 5px 0px 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#showPass {
+    margin: 10px 5px 0px 20px;
+    font-weight: bold;
+}
+
+.btn {
+    margin-left: 0px;
+    width: 355px;
+    background-color: rgb(71, 49, 19) ;
+    padding: 10px;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 6px 4px 10px rgb(180, 142, 91);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: bolder;
+    font-size: large;
+    color: rgb(240, 185, 84);
+    height: 40px;
+    margin-top: 15px;
+
+}
+
+.error{
+    background-color:  rgb(71, 49, 19);
+    color:white;
+    padding:5px;
+    width: fit-content;
+    margin-left: 200px;
+    margin-top: -15px;
+    margin-bottom: 5px;
+    border-radius: 10px;
+    transition: 0.8 ease-in;
+    box-shadow: 4px 4px 5px rgb(122, 82, 89) ;
+    font-size: 13px;
+}

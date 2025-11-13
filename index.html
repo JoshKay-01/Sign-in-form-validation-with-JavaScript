@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    
+</head>
+  <body>
+  
+    <div class="container">
+      <form action="" target="_blank" method="post">
+        <div class="formHeader ">CREATE ACCOUNT</div>
+        <label for="uname">Username</label><br>
+        <input type="text" id="uname" onclick="clrUsername()" value="Enter Username" required><br><br>
+      
+
+        <label for="email">Email</label><br>
+        <input type="email" id="email" oninput="emailCheck"  onclick="clrEmail()" value="Enter Email" autocomplete="off" required><br><br>
+
+        <label for="password">Password</label><br>
+        <input type="password" id="password" required> <br>
+        <input id="showPass"  type="checkbox" onclick="showPassword()">Show Password<br><br>
+
+        <div id="password-message" style="display:none;" required>
+          <p id="length" class="invalid">Minimum 8 characters</p>
+          <p id="letter" class="invalid">At least, one lowercase letter</p>
+          <p id="capital" class="invalid">At least, one uppercase letter</p>
+          <p id="number" class="invalid">At least, one number</p>
+          <p id="special" class="invalid">At least, ome special character</p>
+        </div>
+
+
+        <label for="Password">Confirm Password</label><br>
+        <input type="password" id="passwordField"><br>
+        <input class="showPass" type="checkbox" onclick="confirmPassword()"> Show Password
+        
+        <div class="msg"></div>
+        
+        <button class="btn" id="submit" type="submit" onclick="validation()">Submit</button>
+      </form>
+      </div>
+
+    <script src="js/main.js"></script>
+  </body>
